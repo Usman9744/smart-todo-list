@@ -1,5 +1,5 @@
-[package]
-name = "my_first_project"
+﻿[package]
+name = "smart-todo-list"
 version = "0.1.0"
 authors = ["Mohammad Usman <usman2003qa@gmail.com>"]
 edition = "2021"
